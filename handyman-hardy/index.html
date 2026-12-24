@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Handyman Hardy LLC | Handyman &amp; Home Improvement in Noblesville &amp; Westfield, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--char:#26292e;--char2:#32363d;--copper:#c2703e;--copper-d:#a2592c;--cream:#f3efe9;--ink:#26292e;--muted:#666b72;--line:#e2dcd3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Barlow",-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3,.logo,.big{font-family:"Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.demo{background:#fbeedd;color:#6d4a22;font-size:13px;text-align:center;padding:6px 12px}
+.utility{background:var(--copper);color:#fff;font-weight:600;font-size:14px}
+.utility .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:6px;padding-bottom:6px;flex-wrap:wrap}
+.utility a{color:#fff;text-decoration:none}
+header{background:var(--char);color:#fff;border-bottom:4px solid var(--copper)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;height:78px}
+.logo{font-size:30px;font-weight:700;text-decoration:none;color:#fff;display:flex;align-items:center;gap:10px}
+.logo i{font-style:normal;background:var(--copper);padding:2px 9px}
+header nav{display:flex;gap:22px;align-items:center}
+header nav a{text-decoration:none;font-weight:600;color:#d7dadf}
+.btn{display:inline-block;background:var(--copper);color:#fff!important;text-decoration:none;font-family:"Barlow Condensed",sans-serif;text-transform:uppercase;font-weight:700;font-size:20px;letter-spacing:.05em;padding:12px 26px;clip-path:polygon(0 0,100% 0,100% 72%,94% 100%,0 100%)}
+.btn:hover{background:var(--copper-d)}
+.btn.dark{background:var(--char)}
+.hero{background:var(--cream);overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch}
+.hero .txt{padding:84px 50px 84px 0}
+.stripe{display:inline-block;background:repeating-linear-gradient(135deg,var(--char) 0 10px,var(--char2) 10px 20px);color:#fff;font-weight:700;font-size:13px;letter-spacing:.16em;text-transform:uppercase;padding:6px 14px}
+h1{font-size:72px;line-height:.95;margin:18px 0 18px;font-weight:700}
+h1 em{font-style:normal;color:var(--copper)}
+.lead{color:var(--muted);font-size:19px;margin:0 0 28px;max-width:500px}
+.cta{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.cta .tel{font-weight:700;font-size:20px;text-decoration:none}
+.hero .pic{position:relative;margin-right:calc(50% - 50vw)}
+.hero .pic img{width:100%;height:100%;min-height:560px;object-fit:cover;display:block;clip-path:polygon(12% 0,100% 0,100% 100%,0 100%)}
+section{padding:76px 0}
+h2{font-size:48px;margin:0 0 8px;line-height:1;font-weight:700}
+.sub{color:var(--muted);margin:0 0 34px;max-width:660px}
+.svc{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border:2px solid var(--char)}
+.svc div{padding:26px 22px;border-right:2px solid var(--char);border-bottom:2px solid var(--char);position:relative}
+.svc div:nth-child(4n){border-right:0}
+.svc div:nth-child(n+5){border-bottom:0}
+.svc .n{font-family:"Barlow Condensed",sans-serif;font-size:42px;color:var(--copper);line-height:1;font-weight:700}
+.svc h3{margin:8px 0 6px;font-size:24px}
+.svc p{margin:0;color:var(--muted);font-size:16px}
+.gallery{background:var(--char);color:#fff}
+.gallery h2{color:#fff}
+.gallery .sub{color:#b9bec6}
+.gal{display:grid;grid-template-columns:2fr 1fr 1fr;gap:16px}
+.gal figure{margin:0;position:relative}
+.gal img{width:100%;height:340px;object-fit:cover;display:block}
+.gal figcaption{position:absolute;left:0;bottom:0;background:var(--copper);padding:6px 14px;font-weight:700;text-transform:uppercase;font-family:"Barlow Condensed",sans-serif;font-size:18px;letter-spacing:.04em}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.badge{background:var(--char);color:#fff;padding:34px 30px;border-left:8px solid var(--copper)}
+.badge b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:64px;line-height:1;color:var(--copper)}
+.badge span{display:block;text-transform:uppercase;letter-spacing:.12em;font-weight:700;margin-top:6px}
+.badge p{color:#c7ccd3;margin:18px 0 0}
+.reviews{background:var(--cream)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rev{background:#fff;padding:26px;border-bottom:5px solid var(--copper);box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.rev .stars{color:var(--copper);letter-spacing:2px}
+.rev p{margin:8px 0 14px}
+.rev .who{font-weight:700;text-transform:uppercase;font-family:"Barlow Condensed",sans-serif;font-size:18px;letter-spacing:.04em}
+.contact{background:var(--copper);color:#fff}
+.contact .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact h2{color:#fff}
+.contact p{margin:4px 0 0;color:#fbe6d8}
+.big{font-size:54px;font-weight:700;text-decoration:none;color:#fff}
+.contact .btn{background:#fff;color:var(--char)!important}
+footer{background:var(--char);color:#b9bec6;padding:22px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:960px){
+ .hero .wrap{grid-template-columns:1fr}
+ .hero .txt{padding:50px 0 36px}
+ .hero .pic{margin-right:0}
+ .hero .pic img{clip-path:none;min-height:0;height:340px}
+ .svc{grid-template-columns:1fr 1fr}
+ .svc div{border-right:2px solid var(--char)!important;border-bottom:2px solid var(--char)!important}
+ .svc div:nth-child(2n){border-right:0!important}
+ .gal{grid-template-columns:1fr 1fr}
+ .gal figure:first-child{grid-column:1/3}
+ .about .wrap{grid-template-columns:1fr}
+ .rev-grid{grid-template-columns:1fr}
+ header nav a:not(.btn){display:none}
+ h1{font-size:58px}
+}
+@media(max-width:560px){
+ h1{font-size:46px} h2{font-size:38px}
+ .svc{grid-template-columns:1fr}
+ .svc div{border-right:0!important}
+ .gal{grid-template-columns:1fr}
+ .gal figure:first-child{grid-column:auto}
+ .gal img{height:240px}
+ .big{font-size:42px}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for Handyman Hardy LLC. This is not the company's official website.</div>
+<div class="utility"><div class="wrap"><span>Veteran owned &amp; operated · Noblesville &amp; Westfield, IN</span><a href="tel:+13177744578">Call Jon: (317) 774-4578</a></div></div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><i>HH</i> Handyman Hardy LLC</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a class="btn" href="tel:+13177744578">Get an Estimate</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" style="padding:0">
+  <div class="wrap">
+    <div class="txt">
+      <span class="stripe">Your neighborhood handyman</span>
+      <h1>Repairs, remodels &amp; <em>everything in between.</em></h1>
+      <p class="lead">Handyman Hardy LLC is a veteran-owned handyman service serving Noblesville, Westfield, Hamilton County, and the greater Indianapolis area.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+13177744578">Get an Estimate</a>
+        <a class="tel" href="tel:+13177744578">(317) 774-4578</a>
+      </div>
+    </div>
+    <div class="pic">
+      <img src="img/hero.jpg" alt="Handyman installing a wooden sliding barn door in a bright home hallway" fetchpriority="high" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p class="sub">From basic repairs to complete renovations, including maintenance for HOAs.</p>
+    <div class="svc">
+      <div><div class="n">01</div><h3>Home Repairs</h3><p>Fixing steps, doors, windows, and the everyday repairs that keep your home in shape.</p></div>
+      <div><div class="n">02</div><h3>Bathroom Remodels</h3><p>Shower replacements, vanity makeovers, new fixtures, tile work, and added storage.</p></div>
+      <div><div class="n">03</div><h3>Doors &amp; Barn Doors</h3><p>Door repairs and adjustments, removing interior doors, and hanging barn doors.</p></div>
+      <div><div class="n">04</div><h3>Built-Ins &amp; Shelving</h3><p>Built-in shelving, wall units, closet systems, and small shelves.</p></div>
+      <div><div class="n">05</div><h3>Tile &amp; Flooring</h3><p>Tile installation, including marble tile, done with care for a clean finish.</p></div>
+      <div><div class="n">06</div><h3>Fixtures &amp; Installation</h3><p>Light fixtures, framed art, garage overhead storage, and other installations.</p></div>
+      <div><div class="n">07</div><h3>Complete Remodels</h3><p>Larger renovation projects that update and transform your space.</p></div>
+      <div><div class="n">08</div><h3>HOA Maintenance</h3><p>Reliable handyman help for HOAs, from basic repairs to more complex work.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="work">
+  <div class="wrap">
+    <h2>Recent projects</h2>
+    <p class="sub">Bathroom remodels, barn doors, and custom built-ins.</p>
+    <div class="gal">
+      <figure><img src="img/bath.jpg" alt="Remodeled bathroom with a tiled walk-in shower and new vanity" decoding="async"><figcaption>Bathroom remodel</figcaption></figure>
+      <figure><img src="img/hero.jpg" alt="Wooden barn door on a sliding track" decoding="async"><figcaption>Barn door install</figcaption></figure>
+      <figure><img src="img/shelf.jpg" alt="Custom built-in shelving unit in a living room" decoding="async"><figcaption>Built-in shelving</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="badge">
+      <b>20+</b><span>Years in home improvement</span>
+      <p>Veteran owned and operated. Honest, reliable, and focused on quality workmanship.</p>
+    </div>
+    <div>
+      <h2>About Handyman Hardy</h2>
+      <p>Handyman Hardy LLC is led by Jon Hardy, your go-to neighborhood handyman with over 20 years of experience in home improvement. We're veteran owned and operated, and we serve homeowners and HOAs across Hamilton County and the greater Indianapolis area.</p>
+      <p>Jon is known for diagnosing problems carefully and walking you through your options before the work begins, whether it's a leaky window, a door that needs adjusting, or a full bathroom remodel.</p>
+      <a class="btn dark" href="tel:+13177744578">Get an Estimate</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>Customer reviews</h2>
+    <p class="sub">Rated 5.0 stars from 7 reviews on Google.</p>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>“Jon was great at diagnosing an issue with our leaky windows. He gave us a couple of options on ways he could repair them and the work he did looks great. He seems knowledgeable and his pricing is very reasonable. Any other home maintenance needs we have, he will be our first call.”</p><div class="who">Sydney Lidstrom · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Jon has done a lot of work for me over the past several months. He has a terrific work ethic and truly cares about his clients. He did every thing possible to ensure the workmanship was of the highest quality and to my expectations!”</p><div class="who">Laurie Tatich · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Handyman Hardy was on time, professional, and gave us a quality finished product. We are definitely going to use them again in the near future. Highly recommend!”</p><div class="who">Chris Bocklage · Google review</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <h2>Have a project in mind?</h2>
+      <p>Call for a free consultation and estimate. Email: <a href="mailto:handymanhardyllc@gmail.com">handymanhardyllc@gmail.com</a></p>
+    </div>
+    <a class="big" href="tel:+13177744578">(317) 774-4578</a>
+    <a class="btn" href="tel:+13177744578">Get an Estimate</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© Handyman Hardy LLC · Noblesville / Westfield, IN</span><span>Demo site for preview purposes only.</span></div>
+</footer>
+</body>
+</html>

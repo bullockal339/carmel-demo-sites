@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Havenwood Lawn &amp; Landscaping LLC | Lawn Care &amp; Landscaping in Noblesville, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--sage:#6f8a62;--sage-d:#4f6845;--cream:#f7f4ec;--ink:#2b3328;--muted:#626b5c;--line:#e2dccb}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Nunito Sans",-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.7}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.demo{background:#efe9da;color:#6d6246;font-size:13px;text-align:center;padding:7px 14px;letter-spacing:.02em}
+header{padding:22px 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{font-family:"Fraunces",Georgia,serif;font-size:24px;text-decoration:none;display:flex;align-items:center;gap:10px;color:var(--sage-d)}
+.brand small{display:block;font-family:"Nunito Sans",sans-serif;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;gap:26px;align-items:center}
+nav a{text-decoration:none;font-weight:600;font-size:15px}
+.pill{display:inline-block;background:var(--sage-d);color:#fff!important;text-decoration:none;font-weight:700;padding:13px 26px;border-radius:999px}
+.pill:hover{background:#3d5236}
+.pill.ghost{background:transparent;color:var(--sage-d)!important;border:2px solid var(--sage-d)}
+.hero{padding:30px 0 70px}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:56px;align-items:center}
+.kicker{font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--sage-d);font-weight:700}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:58px;line-height:1.05;margin:16px 0 18px;letter-spacing:-.01em}
+.lead{font-size:19px;color:var(--muted);margin:0 0 28px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.tel{font-weight:700;text-decoration:none;font-size:18px}
+.hero-img{position:relative}
+.hero-img img{width:100%;height:520px;object-fit:cover;border-radius:260px 260px 18px 18px;display:block;box-shadow:0 30px 60px rgba(60,70,50,.18)}
+.hero-img .badge{position:absolute;left:-24px;bottom:36px;background:#fff;border-radius:16px;padding:14px 20px;box-shadow:0 12px 30px rgba(0,0,0,.12);font-weight:700}
+.hero-img .badge span{display:block;font-weight:400;font-size:13px;color:var(--muted)}
+section{padding:72px 0}
+h2{font-family:"Fraunces",Georgia,serif;font-weight:500;font-size:40px;margin:0 0 12px;line-height:1.15}
+.center{text-align:center}
+.center .sub{margin-left:auto;margin-right:auto}
+.sub{color:var(--muted);max-width:640px;margin:0 0 36px;font-size:17px}
+.svc-list{display:grid;grid-template-columns:1fr 1fr;gap:0 60px;border-top:1px solid var(--line)}
+.svc{display:grid;grid-template-columns:56px 1fr;gap:16px;padding:26px 0;border-bottom:1px solid var(--line)}
+.svc .num{font-family:"Fraunces",Georgia,serif;font-size:30px;color:var(--sage)}
+.svc h3{margin:0 0 4px;font-size:20px}
+.svc p{margin:0;color:var(--muted)}
+.photos{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;margin-top:44px}
+.photos img{width:100%;height:100%;min-height:260px;object-fit:cover;border-radius:18px;display:block}
+.about{background:#fff}
+.about .wrap{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
+.about img{width:100%;border-radius:18px 120px 18px 120px;display:block;height:420px;object-fit:cover}
+.clients{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.clients span{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:600;font-size:14px;background:var(--cream)}
+.reviews{background:var(--sage-d);color:#fff}
+.reviews h2{color:#fff}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.rev{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:18px;padding:26px}
+.rev .stars{color:#f2d27a;letter-spacing:3px;margin-bottom:10px}
+.rev p{margin:0 0 14px;font-family:"Fraunces",Georgia,serif;font-size:18px;line-height:1.5}
+.rev .who{font-size:14px;opacity:.85}
+.rating{opacity:.9}
+.contact{text-align:center}
+.contact .box{background:#fff;border-radius:28px;padding:56px 30px;box-shadow:0 20px 50px rgba(60,70,50,.1)}
+.contact .big{display:inline-block;font-family:"Fraunces",Georgia,serif;font-size:44px;text-decoration:none;margin:6px 0 22px;color:var(--sage-d)}
+.contact .em{margin-top:18px;color:var(--muted)}
+footer{padding:26px 0;border-top:1px solid var(--line);font-size:14px;color:var(--muted)}
+footer .wrap{display:flex;justify-content:between;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){
+ .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:36px}
+ .hero-img img{height:380px}
+ h1{font-size:44px}
+ .rev-grid{grid-template-columns:1fr}
+ .photos{grid-template-columns:1fr}
+ nav a:not(.pill){display:none}
+}
+@media(max-width:600px){
+ h1{font-size:38px} h2{font-size:32px}
+ .svc-list{grid-template-columns:1fr}
+ .hero-img img{height:300px;border-radius:150px 150px 14px 14px}
+ .hero-img .badge{left:10px;bottom:14px}
+ .contact .big{font-size:34px}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for Havenwood Lawn &amp; Landscaping LLC. This is not the company's official website.</div>
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top"><span>Havenwood<small>Lawn &amp; Landscaping</small></span></a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="pill" href="tel:+13179840130">Get an Estimate</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <div class="kicker">Noblesville · Westfield · Fishers · Carmel</div>
+      <h1>Beautiful lawns and landscapes, cared for season after season.</h1>
+      <p class="lead">Havenwood Lawn &amp; Landscaping LLC provides lawn care and landscaping for residential, commercial, and HOA properties across the north side of Indianapolis.</p>
+      <div class="actions">
+        <a class="pill" href="tel:+13179840130">Get an Estimate</a>
+        <a class="tel" href="tel:+13179840130">(317) 984-0130</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="img/hero.jpg" alt="Freshly mowed lawn with stripes in front of a two-story suburban brick home" fetchpriority="high" decoding="async">
+      <div class="badge">Residential · Commercial · HOA<span>Serving the north side of Indy</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="center">
+      <h2>Our Services</h2>
+      <p class="sub">From weekly mowing to fresh landscape beds, we keep your property looking its best all year.</p>
+    </div>
+    <div class="svc-list">
+      <div class="svc"><div class="num">01</div><div><h3>Lawn Mowing &amp; Maintenance</h3><p>Regular mowing and lawn maintenance that keeps your grass healthy and neatly cut.</p></div></div>
+      <div class="svc"><div class="num">02</div><div><h3>Mulch &amp; Bed Edging</h3><p>Fresh mulch and crisply defined beds that give your landscape a clean, finished look.</p></div></div>
+      <div class="svc"><div class="num">03</div><div><h3>Shrubs, Bushes &amp; Pruning</h3><p>Shrub installation and bush pruning to keep your plantings shaped and healthy.</p></div></div>
+      <div class="svc"><div class="num">04</div><div><h3>Seasonal Flowers</h3><p>Spring and fall flower planting to add color to your beds throughout the year.</p></div></div>
+      <div class="svc"><div class="num">05</div><div><h3>Spring Clean-Ups</h3><p>Clear away winter debris and get your lawn and beds ready for the growing season.</p></div></div>
+      <div class="svc"><div class="num">06</div><div><h3>Weed Control</h3><p>Weed control for lawns and beds so your property stays tidy and well kept.</p></div></div>
+      <div class="svc"><div class="num">07</div><div><h3>Overgrown Property Clean-Up</h3><p>Overgrown yard? We can bring it back under control and turn it around.</p></div></div>
+      <div class="svc"><div class="num">08</div><div><h3>HOA &amp; Commercial Grounds</h3><p>Lawn and landscape care for HOA communities and commercial properties.</p></div></div>
+    </div>
+    <div class="photos">
+      <img src="img/beds.jpg" alt="Landscaping beds with fresh mulch, trimmed shrubs, and colorful spring flowers in front of a suburban home" decoding="async">
+      <img src="img/crew.jpg" alt="Commercial mower cutting a wide lawn beside an office building and pond" decoding="async">
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <img src="img/crew.jpg" alt="Commercial lawn mower maintaining a large green lawn" decoding="async">
+    <div>
+      <h2>About Havenwood Lawn &amp; Landscaping</h2>
+      <p>Havenwood Lawn &amp; Landscaping LLC is based in Noblesville and has been caring for properties on the north side of Indianapolis since 2018. We work with homeowners, businesses, and HOA communities.</p>
+      <p>Whether your yard needs regular mowing, a fresh layer of mulch, new shrubs and flowers, or help with an overgrown property, we'll put together a plan that fits your property.</p>
+      <div class="clients"><span>Residential</span><span>Commercial</span><span>HOA</span></div>
+      <p style="margin-top:26px"><a class="pill" href="tel:+13179840130">Get an Estimate</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <h2>What our customers say</h2>
+    <p class="rating">Rated 5.0 stars from 3 reviews on Google.</p>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>“Rob didn’t hesitate to jump in and take over mowing my yard. My yard was in pretty bad shape, but Rob saved the day and turned it around into something beautiful!”</p><div class="who">Blaine Hillan · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Havenwood lawn service does an awesome job. Always on time, professional and does excellent work. We highly recommend!”</p><div class="who">Veronika Brake · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Great company!”</p><div class="who">Brad Myers · Google review</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="box">
+      <h2>Ready for a yard you'll love?</h2>
+      <p class="sub center" style="margin:0 auto 10px">Call Havenwood Lawn &amp; Landscaping for an estimate.</p>
+      <a class="big" href="tel:+13179840130">(317) 984-0130</a><br>
+      <a class="pill" href="tel:+13179840130">Get an Estimate</a>
+      <p class="em">Email: <a href="mailto:havenwoodlawnservice@gmail.com">havenwoodlawnservice@gmail.com</a> · Noblesville, IN</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© Havenwood Lawn &amp; Landscaping LLC · Noblesville, IN 46062</span><span>Demo site for preview purposes only.</span></div>
+</footer>
+</body>
+</html>

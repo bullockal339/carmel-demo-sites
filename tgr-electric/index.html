@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>TGR Electric LLC | Residential Electrician in Westfield &amp; Carmel, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0d1117;--bg2:#151c26;--card:#1b2431;--yellow:#ffd23f;--text:#eef2f6;--muted:#a3aebd;--line:#2a3545}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Inter",-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3,.logo{font-family:"Space Grotesk","Inter",sans-serif}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+.demo{background:#1b2431;color:#c9b35a;font-size:13px;text-align:center;padding:6px 12px;border-bottom:1px solid var(--line)}
+.topbar{background:var(--yellow);color:#0d1117;font-size:14px;font-weight:600}
+.topbar .wrap{display:flex;justify-content:space-between;gap:12px;padding-top:7px;padding-bottom:7px;flex-wrap:wrap}
+.topbar a{text-decoration:none;font-weight:700}
+header.nav{position:sticky;top:0;z-index:20;background:rgba(13,17,23,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:20px}
+.logo .bolt{width:36px;height:36px;background:var(--yellow);color:#0d1117;display:flex;align-items:center;justify-content:center;font-size:20px;clip-path:polygon(20% 0,100% 0,80% 100%,0 100%)}
+.nav nav{display:flex;gap:24px;align-items:center}
+.nav nav a{text-decoration:none;color:var(--muted);font-weight:600;font-size:15px}
+.nav nav a:hover{color:#fff}
+.btn{display:inline-block;background:var(--yellow);color:#0d1117!important;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:4px}
+.btn:hover{background:#ffdf70}
+.btn.small{padding:9px 16px}
+.btn.outline{background:transparent;color:#fff!important;border:2px solid #fff}
+.hero{position:relative;min-height:640px;display:flex;align-items:center;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,17,23,.96) 0%,rgba(13,17,23,.82) 45%,rgba(13,17,23,.35) 100%)}
+.hero .wrap{position:relative;z-index:2;padding-top:80px;padding-bottom:80px}
+.hero .inner{max-width:640px}
+.tag{display:inline-flex;align-items:center;gap:8px;color:var(--yellow);font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:13px}
+h1{font-size:60px;line-height:1.05;margin:16px 0 18px;letter-spacing:-.02em}
+.lead{font-size:19px;color:#cdd5df;margin:0 0 30px}
+.cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.cta .tel{font-weight:700;font-size:19px;text-decoration:none}
+.stats{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
+.stats .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.stats div{padding:24px 18px;border-left:1px solid var(--line)}
+.stats div:first-child{border-left:0}
+.stats b{display:block;font-family:"Space Grotesk",sans-serif;font-size:26px;color:var(--yellow)}
+.stats span{color:var(--muted);font-size:14px}
+section{padding:80px 0}
+h2{font-size:40px;margin:0 0 10px;letter-spacing:-.015em}
+.sub{color:var(--muted);margin:0 0 36px;max-width:660px;font-size:17px}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.svc article{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--yellow);padding:26px;border-radius:6px}
+.svc .ico{font-size:28px}
+.svc h3{margin:10px 0 6px;font-size:20px}
+.svc p{margin:0;color:var(--muted)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:24px}
+.split figure{margin:0;position:relative;border-radius:8px;overflow:hidden}
+.split img{width:100%;height:320px;object-fit:cover;display:block}
+.split figcaption{position:absolute;left:0;right:0;bottom:0;padding:40px 22px 18px;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:600}
+.about{background:var(--bg2)}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:start}
+.hours{border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.hours div{display:flex;justify-content:space-between;padding:12px 18px;border-bottom:1px solid var(--line);background:var(--card)}
+.hours div:last-child{border-bottom:0}
+.hours .closed{color:#f08a7a}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rev{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:24px}
+.rev .stars{color:var(--yellow);letter-spacing:2px}
+.rev p{margin:10px 0 14px;color:#dbe2ea}
+.rev .who{font-weight:600;font-size:14px;color:var(--muted)}
+.contact{background:var(--yellow);color:#0d1117;text-align:center}
+.contact .sub{color:#3b3416;margin-left:auto;margin-right:auto}
+.contact .big{display:inline-block;font-family:"Space Grotesk",sans-serif;font-size:52px;font-weight:700;text-decoration:none;margin:4px 0 20px}
+.contact .btn{background:#0d1117;color:var(--yellow)!important}
+footer{padding:26px 0;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){
+ .svc,.rev-grid{grid-template-columns:1fr 1fr}
+ .about .wrap,.split{grid-template-columns:1fr}
+ .stats .wrap{grid-template-columns:1fr 1fr}
+ h1{font-size:46px}
+ .nav nav a:not(.btn){display:none}
+}
+@media(max-width:600px){
+ .svc,.rev-grid,.stats .wrap{grid-template-columns:1fr}
+ .stats div{border-left:0;border-top:1px solid var(--line)}
+ h1{font-size:38px} h2{font-size:31px}
+ .hero{min-height:0}
+ .contact .big{font-size:38px}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for TGR Electric LLC. This is not the company's official website.</div>
+<div class="topbar"><div class="wrap"><span>Your personal, residential electrician</span><span>Mon–Fri 9:00 AM – 5:00 PM · <a href="tel:+13173711928">(317) 371-1928</a></span></div></div>
+<header class="nav">
+  <div class="wrap">
+    <a class="logo" href="#top"><span class="bolt">⚡</span>TGR Electric LLC</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#contact">Contact</a>
+      <a class="btn small" href="tel:+13173711928">Get an Estimate</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <img class="bg" src="img/hero.jpg" alt="Open-concept living room with recessed lighting, pendant lights, and a ceiling fan" fetchpriority="high" decoding="async">
+  <div class="wrap">
+    <div class="inner">
+      <div class="tag">⚡ Residential electrician · Westfield &amp; Carmel</div>
+      <h1>Residential electrical work done right, by an electrician you can call directly.</h1>
+      <p class="lead">TGR Electric LLC handles lighting, ceiling fans, outlets, repairs, and EV charger circuits for homeowners in Westfield, Carmel, and nearby communities.</p>
+      <div class="cta">
+        <a class="btn" href="tel:+13173711928">Get an Estimate</a>
+        <a class="btn outline" href="#services">View Services</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="wrap">
+    <div><b>5.0 ★</b><span>Google rating from 15 reviews</span></div>
+    <div><b>Paul</b><span>Your electrician at TGR</span></div>
+    <div><b>Mon–Fri</b><span>9:00 AM – 5:00 PM</span></div>
+    <div><b>Westfield</b><span>Serving Carmel &amp; nearby</span></div>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Electrical Services</h2>
+    <p class="sub">Residential electrical projects, from a single fixture to wiring new rooms.</p>
+    <div class="svc">
+      <article><div class="ico">💡</div><h3>Lighting Installation</h3><p>New light fixtures, pendant lights, recessed lighting, and updated lighting for any room.</p></article>
+      <article><div class="ico">🌀</div><h3>Ceiling Fans</h3><p>Ceiling fan installation and replacement, including rooms that don't yet have wiring for them.</p></article>
+      <article><div class="ico">🔌</div><h3>Outlets &amp; Electrical Boxes</h3><p>Adding outlets, installing electrical boxes, and relocating lights where you need them.</p></article>
+      <article><div class="ico">🚗</div><h3>EV Charger Circuits</h3><p>Electrical feeds and outlets for home electric vehicle chargers.</p></article>
+      <article><div class="ico">🔆</div><h3>Under-Cabinet LED Lighting</h3><p>Direct-wire LED lighting installed under kitchen cabinets.</p></article>
+      <article><div class="ico">🛠️</div><h3>Electrical Repairs</h3><p>Troubleshooting and repairs for breakers, wiring, and other electrical problems.</p></article>
+    </div>
+    <div class="split">
+      <figure><img src="img/fan.jpg" alt="Electrician on a ladder installing a ceiling fan in a room with a vaulted ceiling" decoding="async"><figcaption>Ceiling fan and lighting installation</figcaption></figure>
+      <figure><img src="img/ev.jpg" alt="Home electric vehicle charger mounted on a garage wall next to an electric car" decoding="async"><figcaption>Home EV charger circuits</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div>
+      <h2>About TGR Electric LLC</h2>
+      <p>TGR Electric LLC is a residential electrical contractor based in Westfield, Indiana, serving homeowners in Westfield, Carmel, and the surrounding area. Paul works directly with each customer, from the first estimate through the finished job.</p>
+      <p>Customers often mention clear communication about pricing and careful, professional work. Call to talk through your project and get an estimate.</p>
+      <a class="btn" href="tel:+13173711928">Get an Estimate</a>
+    </div>
+    <div class="hours">
+      <div><span>Monday</span><span>9:00 AM – 5:00 PM</span></div>
+      <div><span>Tuesday</span><span>9:00 AM – 5:00 PM</span></div>
+      <div><span>Wednesday</span><span>9:00 AM – 5:00 PM</span></div>
+      <div><span>Thursday</span><span>9:00 AM – 5:00 PM</span></div>
+      <div><span>Friday</span><span>9:00 AM – 5:00 PM</span></div>
+      <div><span>Saturday</span><span class="closed">Closed</span></div>
+      <div><span>Sunday</span><span class="closed">Closed</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2>What our customers say</h2>
+    <p class="sub">Rated 5.0 stars from 15 reviews on Google.</p>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>“Paul is always going to be our “go to” electrician. He’s done several projects for us now. He is professional, knowledgeable, reliable and reasonable. You won’t regret calling TGR!”</p><div class="who">Lisa Banning · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Paul @ TGR was a joy to work with. His prices were very reasonable. I appreciated the fact that he spent time discussing options with us and then followed through with everything just like he said he would. He was a true professional and I would highly recommend him to family and friends.”</p><div class="who">Elaine Parker · Google review</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Highly recommend Paul for all electrical needs. We didn’t have hook ups for lights in any bedroom and he put them in place and hung our fans. They look amazing!”</p><div class="who">Kayla Huhn · Google review</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Need an electrician?</h2>
+    <p class="sub">Call TGR Electric to talk about your project and get an estimate.</p>
+    <a class="big" href="tel:+13173711928">(317) 371-1928</a><br>
+    <a class="btn" href="tel:+13173711928">Get an Estimate</a>
+    <p style="margin-top:18px">Email: <a href="mailto:tgrelectric@gmail.com">tgrelectric@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© TGR Electric LLC · Westfield, IN</span><span>Demo site for preview purposes only.</span></div>
+</footer>
+</body>
+</html>

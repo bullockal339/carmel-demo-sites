@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Z &amp; Z Lawncare | Lawn Care &amp; Landscaping in Noblesville, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--terra:#b5532a;--terra-d:#8e3d1c;--olive:#4d5a32;--olive-d:#384223;--cream:#faf6ef;--sand:#f0e6d6;--ink:#2c271f;--muted:#6b6154;--line:#e3d6c3}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Karla",-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--cream);line-height:1.65;font-size:17px}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3,.logo{font-family:"Bitter",Georgia,serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+.demo{background:#f6ead8;color:#6d5432;font-size:13px;text-align:center;padding:6px 12px}
+header{background:var(--olive);color:#fff}
+header .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:24px;padding-top:16px;padding-bottom:16px}
+.logo{font-size:26px;font-weight:800;text-decoration:none;color:#fff;display:flex;align-items:center;gap:10px}
+.logo b{background:var(--terra);padding:4px 10px;border-radius:4px}
+header nav{display:flex;justify-content:center;gap:26px}
+header nav a{text-decoration:none;font-weight:700;color:#ece6d8}
+.btn{display:inline-block;background:var(--terra);color:#fff!important;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:4px;border-bottom:3px solid var(--terra-d)}
+.btn:hover{background:var(--terra-d)}
+.btn.light{background:#fff;color:var(--olive-d)!important;border-bottom-color:#cdbfa8}
+.hero{background:var(--cream);padding:56px 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:end}
+.hero .txt{padding-bottom:64px}
+.label{display:inline-block;background:var(--sand);color:var(--terra-d);font-weight:700;padding:5px 12px;border-radius:3px;font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+h1{font-size:54px;line-height:1.08;margin:18px 0 16px;font-weight:800}
+.lead{color:var(--muted);font-size:19px;margin:0 0 28px}
+.actions{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.actions .tel{font-weight:700;font-size:20px;text-decoration:none;color:var(--olive-d)}
+.hero .pic{position:relative}
+.hero .pic img{width:100%;height:520px;object-fit:cover;display:block;border-radius:180px 8px 0 0;border:10px solid #fff;border-bottom:0;box-shadow:0 -10px 40px rgba(60,45,25,.12)}
+.seasons{background:var(--olive);color:#fff;padding:0}
+.seasons .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.seasons a{text-decoration:none;padding:22px 18px;border-left:1px solid rgba(255,255,255,.15);display:block}
+.seasons a:first-child{border-left:0}
+.seasons b{display:block;font-family:"Bitter",serif;font-size:20px;color:#f3c9a8}
+.seasons span{font-size:15px;color:#dcd6c6}
+section{padding:76px 0}
+h2{font-size:38px;margin:0 0 10px;font-weight:800;line-height:1.15}
+.sub{color:var(--muted);margin:0 0 34px;max-width:680px}
+.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.col{background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+.col .head{background:var(--sand);padding:16px 22px;font-family:"Bitter",serif;font-weight:700;font-size:21px;color:var(--olive-d);border-bottom:3px solid var(--terra)}
+.col ul{list-style:none;margin:0;padding:10px 22px 18px}
+.col li{padding:10px 0;border-bottom:1px dashed var(--line)}
+.col li:last-child{border-bottom:0}
+.col li b{display:block}
+.col li span{color:var(--muted);font-size:15px}
+.feature{background:var(--sand)}
+.feature .wrap{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.mosaic img{width:100%;height:220px;object-fit:cover;display:block;border-radius:6px}
+.mosaic img:first-child{grid-column:1/3;height:280px}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:44px}
+.info{background:#fff;border:1px solid var(--line);border-top:6px solid var(--olive);padding:26px;border-radius:6px}
+.info div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--line)}
+.info div:last-child{border-bottom:0}
+.info span:first-child{color:var(--muted)}
+.contact{background:var(--terra);color:#fff;text-align:center}
+.contact h2{color:#fff}
+.contact p{color:#fbe3d6;margin:0 0 8px}
+.contact .big{display:inline-block;font-family:"Bitter",serif;font-size:48px;font-weight:800;text-decoration:none;margin:4px 0 22px}
+footer{background:var(--olive-d);color:#d6d0c0;padding:24px 0;font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:920px){
+ header .wrap{grid-template-columns:1fr auto}
+ header nav{display:none}
+ .hero .wrap,.feature .wrap,.about{grid-template-columns:1fr;gap:32px}
+ .hero .txt{padding-bottom:0}
+ .hero .pic img{height:380px}
+ .cols{grid-template-columns:1fr}
+ .seasons .wrap{grid-template-columns:1fr 1fr}
+ h1{font-size:42px}
+}
+@media(max-width:560px){
+ h1{font-size:36px} h2{font-size:30px}
+ .hero .pic img{height:300px;border-radius:120px 6px 0 0}
+ .mosaic img,.mosaic img:first-child{height:170px}
+ .contact .big{font-size:36px}
+ .seasons .wrap{grid-template-columns:1fr}
+ .seasons a{border-left:0;border-top:1px solid rgba(255,255,255,.15)}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for Z &amp; Z Lawncare. This is not the company's official website.</div>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top"><b>Z&amp;Z</b> Lawncare</a>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#projects">Our Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="tel:+13174131535">Get an Estimate</a>
+  </div>
+</header>
+
+<section class="hero" id="hero">
+  <div class="wrap">
+    <div class="txt">
+      <span class="label">Noblesville · Hamilton County &amp; surrounding counties</span>
+      <h1>Lawn care and landscaping for every season.</h1>
+      <p class="lead">Z &amp; Z Lawn Care provides full-service lawn maintenance, landscape installs, clean-ups, and snow removal for homes across Hamilton County.</p>
+      <div class="actions">
+        <a class="btn" href="tel:+13174131535">Get an Estimate</a>
+        <a class="tel" href="tel:+13174131535">(317) 413-1535</a>
+      </div>
+    </div>
+    <div class="pic">
+      <img src="img/hero.jpg" alt="Landscaped front yard with fresh black mulch beds, arborvitae privacy trees, and an ornamental tree" fetchpriority="high" decoding="async">
+    </div>
+  </div>
+</section>
+
+<div class="seasons">
+  <div class="wrap">
+    <a href="#services"><b>Spring</b><span>Clean-ups, mulch &amp; installs</span></a>
+    <a href="#services"><b>Summer</b><span>Mowing &amp; lawn maintenance</span></a>
+    <a href="#services"><b>Fall</b><span>Leaf removal &amp; aeration</span></a>
+    <a href="#services"><b>Winter</b><span>Snow removal &amp; ice management</span></a>
+  </div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Our Services</h2>
+    <p class="sub">Full-service lawn and landscape care, from routine maintenance to new installs and drainage work.</p>
+    <div class="cols">
+      <div class="col">
+        <div class="head">Lawn Care</div>
+        <ul>
+          <li><b>Lawn service &amp; maintenance</b><span>Regular care that keeps your lawn healthy and tidy.</span></li>
+          <li><b>Aerating &amp; seeding</b><span>Core aeration and overseeding for a thicker lawn.</span></li>
+          <li><b>Spring clean-up</b><span>Clear away winter debris and prep beds and lawns.</span></li>
+          <li><b>Fall clean-up &amp; leaf removal</b><span>Full property clean-up or curbside leaf pick-up.</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <div class="head">Landscaping</div>
+        <ul>
+          <li><b>Landscape design</b><span>Plans and plantings that add curb appeal.</span></li>
+          <li><b>Mulching</b><span>Fresh mulch or landscape rock, with beds edged.</span></li>
+          <li><b>Pruning &amp; trimming</b><span>Shaping bushes, shrubs, and trees.</span></li>
+          <li><b>Plant &amp; tree installs</b><span>New trees, shrubs, and raised garden beds.</span></li>
+          <li><b>Retaining walls</b><span>New walls and rebuilding old, failing walls.</span></li>
+        </ul>
+      </div>
+      <div class="col">
+        <div class="head">Drainage &amp; Winter</div>
+        <ul>
+          <li><b>Drainage solutions</b><span>Drainage systems for standing water in yards and side yards.</span></li>
+          <li><b>Land leveling</b><span>Fixing unlevel ground and lawn drainage issues.</span></li>
+          <li><b>Snow removal</b><span>Clearing snow from driveways and walkways.</span></li>
+          <li><b>Ice management</b><span>Keeping surfaces safer through icy weather.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="projects">
+  <div class="wrap">
+    <div class="mosaic">
+      <img src="img/hero.jpg" alt="Freshly mulched landscape beds with arborvitae and an ornamental tree" decoding="async">
+      <img src="img/wall.jpg" alt="Newly built block retaining wall beside a leveled lawn" decoding="async">
+      <img src="img/leaves.jpg" alt="Autumn leaves on a suburban lawn and curb ready for removal" decoding="async">
+    </div>
+    <div>
+      <h2>Landscapes that bring your vision to life</h2>
+      <p>From fresh mulch and new plantings to retaining walls and drainage fixes, we handle the outdoor projects that take your property to the next level. Recent work includes new landscape installs with privacy arborvitae, ornamental trees, and raised garden beds, plus retaining wall builds and rebuilds.</p>
+      <p>Tell us what you'd like to change about your yard, and we'll help you plan it.</p>
+      <a class="btn" href="tel:+13174131535">Get an Estimate</a>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap about">
+    <div>
+      <h2>About Z &amp; Z Lawn Care</h2>
+      <p>Z &amp; Z Lawn Care LLC is a full lawn and landscape company based in Noblesville, serving Hamilton County and the surrounding counties. We provide professional, affordable, and reliable work, and we want every customer to be pleased with the results.</p>
+      <p>Whether you need weekly lawn maintenance, a seasonal clean-up, or a brand-new landscape, give us a call to schedule your estimate.</p>
+      <a class="btn" href="tel:+13174131535">Get an Estimate</a>
+    </div>
+    <div class="info">
+      <div><span>Phone</span><span>(317) 413-1535</span></div>
+      <div><span>Email</span><span>z.and.z.lawncare1@&shy;gmail.com</span></div>
+      <div><span>Location</span><span>Noblesville, IN 46062</span></div>
+      <div><span>Service area</span><span>Hamilton County &amp; surrounding counties</span></div>
+      <div><span>Hours</span><span>Mon–Fri 8:00 AM – 5:00 PM</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <h2>Schedule your free estimate</h2>
+    <p>Call or email Z &amp; Z Lawn Care today.</p>
+    <a class="big" href="tel:+13174131535">(317) 413-1535</a><br>
+    <a class="btn light" href="tel:+13174131535">Get an Estimate</a>
+    <p style="margin-top:18px">Email: <a href="mailto:z.and.z.lawncare1@gmail.com">z.and.z.lawncare1@gmail.com</a></p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© Z &amp; Z Lawn Care LLC · Noblesville, IN 46062</span><span>Demo site for preview purposes only.</span></div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>J.W. Lawncare LLC | Lawn Mowing, Trimming &amp; Edging in Fishers, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--green:#2e9e4f;--green-d:#1f7a3a;--lime:#d9f5c8;--mint:#f1faeb;--ink:#17301f;--muted:#55705f;--sun:#ffc845}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Poppins",-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+.demo{background:#fff8df;color:#6b5300;font-size:13px;text-align:center;padding:6px 12px}
+.topline{background:var(--green-d);color:#e7f8dd;font-size:14px;text-align:center;padding:6px 12px}
+.topline a{color:#fff;font-weight:600;text-decoration:none}
+header{padding:18px 0 6px;text-align:center}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:24px}
+.logo .mark{width:42px;height:42px;border-radius:14px;background:var(--green);color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px}
+nav.pills{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:12px;padding-bottom:12px}
+nav.pills a{text-decoration:none;font-weight:600;font-size:15px;padding:8px 16px;border-radius:999px;color:var(--muted)}
+nav.pills a:hover{background:var(--mint);color:var(--green-d)}
+nav.pills a.cta{background:var(--green);color:#fff}
+.hero{padding:26px 0 60px}
+.hero .wrap{position:relative}
+.hero img{width:100%;height:560px;object-fit:cover;border-radius:36px;display:block}
+.hero .panel{position:absolute;left:60px;bottom:-10px;max-width:560px;background:#fff;border-radius:28px;padding:34px 36px;box-shadow:0 24px 60px rgba(23,48,31,.18)}
+.chip{display:inline-block;background:var(--lime);color:var(--green-d);font-weight:700;font-size:13px;padding:5px 14px;border-radius:999px}
+h1{font-size:44px;line-height:1.12;margin:14px 0 12px;font-weight:800;letter-spacing:-.02em}
+.lead{color:var(--muted);margin:0 0 22px;font-size:17px}
+.btn{display:inline-block;background:var(--green);color:#fff!important;text-decoration:none;font-weight:700;padding:13px 24px;border-radius:999px;box-shadow:0 8px 20px rgba(46,158,79,.28)}
+.btn:hover{background:var(--green-d)}
+.btn.alt{background:var(--sun);color:var(--ink)!important;box-shadow:none}
+.tel{margin-left:14px;font-weight:700;text-decoration:none}
+section{padding:70px 0}
+section.mint{background:var(--mint)}
+h2{font-size:34px;margin:0 0 10px;font-weight:800;letter-spacing:-.015em}
+.sub{color:var(--muted);margin:0 0 30px;max-width:640px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border-radius:26px;padding:30px 26px;box-shadow:0 10px 30px rgba(23,48,31,.07);border:1px solid #e4f1dc}
+.card .ico{width:60px;height:60px;border-radius:20px;background:var(--lime);display:flex;align-items:center;justify-content:center;font-size:30px;margin-bottom:16px}
+.card h3{margin:0 0 6px;font-size:21px}
+.card p{margin:0;color:var(--muted)}
+.photo-cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:26px}
+.photo-cards figure{margin:0;background:#fff;border-radius:26px;overflow:hidden;box-shadow:0 10px 30px rgba(23,48,31,.07)}
+.photo-cards img{width:100%;height:280px;object-fit:cover;display:block}
+.photo-cards figcaption{padding:14px 22px;font-weight:600}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center}
+.about img{width:100%;height:420px;object-fit:cover;border-radius:36px;display:block}
+.checks{list-style:none;padding:0;margin:18px 0 26px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.checks li{background:var(--mint);border-radius:14px;padding:10px 14px;font-weight:600}
+.checks li:before{content:"✓ ";color:var(--green-d);font-weight:800}
+.voices{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.voice{background:#fff;border-radius:26px;padding:28px;border:1px solid #e4f1dc}
+.voice p{margin:0 0 12px;font-size:17px}
+.voice .who{font-weight:700;color:var(--green-d);font-size:14px}
+.contact{padding-bottom:80px}
+.contact .banner{background:var(--green);color:#fff;border-radius:36px;padding:54px 36px;text-align:center;position:relative;overflow:hidden}
+.contact .banner:before,.contact .banner:after{content:"";position:absolute;border-radius:50%;background:rgba(255,255,255,.08)}
+.contact .banner:before{width:260px;height:260px;left:-80px;top:-90px}
+.contact .banner:after{width:200px;height:200px;right:-60px;bottom:-80px}
+.contact h2{color:#fff}
+.contact p{color:#e3f6d9}
+.contact .big{display:inline-block;font-size:44px;font-weight:800;text-decoration:none;margin:4px 0 20px;color:#fff}
+footer{padding:24px 0;text-align:center;color:var(--muted);font-size:14px;border-top:1px solid #e4f1dc}
+@media(max-width:900px){
+ .cards{grid-template-columns:1fr}
+ .about,.voices,.photo-cards{grid-template-columns:1fr}
+ .hero img{height:520px}
+ .hero .panel{position:static;margin:-120px 16px 0;max-width:none}
+}
+@media(max-width:600px){
+ h1{font-size:32px} h2{font-size:28px}
+ .hero img{height:300px;border-radius:24px}
+ .hero .panel{margin-top:-60px;padding:24px 22px}
+ .checks{grid-template-columns:1fr}
+ .tel{display:block;margin:14px 0 0}
+ .contact .big{font-size:34px}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for J.W. Lawncare LLC. This is not the company's official website.</div>
+<div class="topline">Fishers, IN · Call or text <a href="tel:+13174104430">(317) 410-4430</a> for a free quote</div>
+<header>
+  <a class="logo" href="#top"><span class="mark">🌱</span>J.W. Lawncare LLC</a>
+  <nav class="pills">
+    <a href="#services">Services</a>
+    <a href="#about">About Joey</a>
+    <a href="#neighbors">From Neighbors</a>
+    <a href="#contact">Contact</a>
+    <a class="cta" href="tel:+13174104430">Get an Estimate</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <img src="img/hero.jpg" alt="Freshly mowed suburban lawn with trimmed edges along the sidewalk in front of a two-story home" fetchpriority="high" decoding="async">
+    <div class="panel">
+      <span class="chip">Mowing · Trimming · Edging</span>
+      <h1>A neatly mowed lawn, every visit.</h1>
+      <p class="lead">J.W. Lawncare LLC is a local, owner-operated lawn care service in Fishers, Indiana, offering professional mowing, trimming, and edging.</p>
+      <a class="btn" href="tel:+13174104430">Get an Estimate</a>
+      <a class="tel" href="tel:+13174104430">(317) 410-4430</a>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2>Lawn Care Services</h2>
+    <p class="sub">Simple, dependable lawn care so your yard always looks its best.</p>
+    <div class="cards">
+      <div class="card"><div class="ico">🚜</div><h3>Lawn Mowing</h3><p>Regular mowing that keeps your grass at the right height and your lawn looking clean and even.</p></div>
+      <div class="card"><div class="ico">✂️</div><h3>Trimming</h3><p>Trimming around fences, trees, beds, and other spots the mower can't reach.</p></div>
+      <div class="card"><div class="ico">📏</div><h3>Edging</h3><p>Crisp edges along sidewalks, driveways, and curbs for a finished look.</p></div>
+    </div>
+    <div class="photo-cards">
+      <figure><img src="img/edge.jpg" alt="String trimmer edging along a concrete sidewalk beside a green lawn" decoding="async"><figcaption>Clean edges along walks and drives</figcaption></figure>
+      <figure><img src="img/mower.jpg" alt="Push mower leaving neat stripes on a backyard lawn with a wooden fence" decoding="async"><figcaption>Neat, even mowing in the backyard</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="mint" id="about">
+  <div class="wrap about">
+    <div>
+      <h2>Meet Joey, owner and operator</h2>
+      <p>Hi, I'm Joey Waymire, owner and operator of J.W. Lawncare. I started my own lawn care business in 2022 after 15 years in professional lawn care.</p>
+      <p>I run J.W. Lawncare myself, so you always deal directly with the person mowing your lawn. Your yard and customer service are always my top priorities.</p>
+      <ul class="checks">
+        <li>Licensed, bonded &amp; insured</li>
+        <li>Free estimates</li>
+        <li>Easy online payment options</li>
+        <li>Owner-operated</li>
+      </ul>
+      <a class="btn" href="tel:+13174104430">Get an Estimate</a>
+    </div>
+    <img src="img/mower.jpg" alt="Lawn mower cutting stripes into a backyard lawn" decoding="async">
+  </div>
+</section>
+
+<section id="neighbors">
+  <div class="wrap">
+    <h2>What neighbors say</h2>
+    <p class="sub">Recommendations from neighbors on Nextdoor.</p>
+    <div class="voices">
+      <div class="voice"><p>“Always does a great job and excellent communication. Highly recommend JW Lawncare”</p><div class="who">J. K. · Fishers, IN</div></div>
+      <div class="voice"><p>“Just finished first season with Joey. I'm very happy I found him on ND. It's been a pleasure working with him. Prompt responses to messages and his own email updates to clients in regards to service/scheduling make him the best landscaper I've dealt with.”</p><div class="who">B. C. · McCordsville, IN</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="banner">
+      <h2>Reserve your spot for the season</h2>
+      <p>Call, text, or email for a free quote.</p>
+      <a class="big" href="tel:+13174104430">(317) 410-4430</a><br>
+      <a class="btn alt" href="tel:+13174104430">Get an Estimate</a>
+      <p style="margin-top:18px">Email: <a href="mailto:jw.lawncare@outlook.com">jw.lawncare@outlook.com</a></p>
+    </div>
+  </div>
+</section>
+
+<footer>© J.W. Lawncare LLC · Fishers, IN · Demo site for preview purposes only.</footer>
+</body>
+</html>

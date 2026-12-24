@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Rio's Landscaping | Landscaping &amp; Lawn Care in Westfield, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3b2d;--forest2:#2c5140;--gold:#c2a15a;--ivory:#f8f5ee;--ink:#22302a;--muted:#5f6b64;--line:#e4ddcd}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Montserrat",-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.7;font-size:16px}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500}
+.wrap{max-width:1140px;margin:0 auto;padding:0 24px}
+.demo{background:#efe8d6;color:#6a5a33;font-size:13px;text-align:center;padding:6px 12px;position:relative;z-index:5}
+.hero{position:relative;min-height:680px;color:#fff;display:flex;flex-direction:column}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,35,27,.55) 0%,rgba(20,35,27,.25) 40%,rgba(20,35,27,.85) 100%)}
+header{position:relative;z-index:3}
+header .wrap{display:flex;align-items:center;justify-content:space-between;padding-top:26px;padding-bottom:26px;border-bottom:1px solid rgba(255,255,255,.25)}
+.logo{font-family:"Cormorant Garamond",Georgia,serif;font-size:30px;text-decoration:none;letter-spacing:.04em}
+.logo span{color:var(--gold)}
+header nav{display:flex;gap:28px;align-items:center}
+header nav a{text-decoration:none;font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.btn{display:inline-block;background:var(--gold);color:#1d2a22!important;text-decoration:none;font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;padding:14px 28px}
+.btn:hover{background:#d4b56f}
+.btn.line{background:transparent;color:#fff!important;border:1px solid rgba(255,255,255,.7)}
+.hero .content{position:relative;z-index:3;margin-top:auto;padding:0 0 80px}
+.hero .content .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:40px}
+.kicker{color:var(--gold);letter-spacing:.24em;text-transform:uppercase;font-size:13px;font-weight:600}
+h1{font-size:76px;line-height:1;margin:14px 0 16px}
+h1 em{font-style:italic;color:#f1e3bf}
+.lead{max-width:560px;color:#e6ebe7;font-size:17px;margin:0}
+.hero .side{text-align:right;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
+.hero .side .tel{font-family:"Cormorant Garamond",serif;font-size:32px;text-decoration:none}
+section{padding:90px 0}
+.eyebrow{color:var(--gold);letter-spacing:.22em;text-transform:uppercase;font-size:12px;font-weight:700}
+h2{font-size:50px;margin:8px 0 14px;line-height:1.05}
+.sub{color:var(--muted);max-width:640px;margin:0 0 40px}
+.center{text-align:center}
+.center .sub{margin-left:auto;margin-right:auto}
+.svc{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.svc div{padding:34px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.5)}
+.svc .ico{font-size:26px;color:var(--gold)}
+.svc h3{font-size:28px;margin:10px 0 6px}
+.svc p{margin:0;color:var(--muted);font-size:15px}
+.about{background:#fff}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.stack{position:relative;padding:0 0 50px 50px}
+.stack img.a{width:82%;height:420px;object-fit:cover;display:block}
+.stack img.b{position:absolute;right:0;bottom:0;width:52%;height:250px;object-fit:cover;border:8px solid #fff;box-shadow:0 16px 40px rgba(0,0,0,.15)}
+.quote{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:30px;color:var(--forest);margin:20px 0}
+.reviews{background:var(--forest);color:#fff}
+.reviews h2{color:#fff}
+.reviews .sub{color:#c9d4cd}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.rev{border:1px solid rgba(194,161,90,.45);padding:30px 26px}
+.rev .stars{color:var(--gold);letter-spacing:3px}
+.rev p{font-family:"Cormorant Garamond",serif;font-size:22px;line-height:1.4;margin:12px 0 16px}
+.rev .who{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:#c9d4cd}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);background:#fff}
+.contact .txt{padding:56px 50px}
+.contact img{width:100%;height:100%;min-height:380px;object-fit:cover;display:block}
+.contact .big{display:inline-block;font-family:"Cormorant Garamond",serif;font-size:48px;text-decoration:none;color:var(--forest);margin:4px 0 20px}
+.details{margin-top:22px;color:var(--muted);font-size:15px}
+footer{background:var(--forest);color:#c9d4cd;padding:24px 0;font-size:13px;border-top:1px solid rgba(255,255,255,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:920px){
+ .svc{grid-template-columns:1fr 1fr}
+ .about .wrap,.contact .wrap,.rev-grid{grid-template-columns:1fr}
+ .hero .content .wrap{flex-direction:column;align-items:flex-start}
+ .hero .side{text-align:left;align-items:flex-start}
+ h1{font-size:56px}
+ header nav a:not(.btn){display:none}
+}
+@media(max-width:580px){
+ .svc{grid-template-columns:1fr}
+ h1{font-size:44px} h2{font-size:38px}
+ .hero{min-height:600px}
+ .stack{padding:0 0 40px 20px}
+ .contact .txt{padding:36px 24px}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for Rio's Landscaping. This is not the company's official website.</div>
+<section class="hero" style="padding:0">
+  <img class="bg" src="img/hero.jpg" alt="Landscaped backyard with a stone patio, manicured shrubs, ornamental grasses, and landscape lighting at dusk" fetchpriority="high" decoding="async">
+  <header>
+    <div class="wrap">
+      <a class="logo" href="#top">Rio's <span>Landscaping</span></a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <a class="btn" href="tel:+13178672500">Get an Estimate</a>
+      </nav>
+    </div>
+  </header>
+  <div class="content">
+    <div class="wrap">
+      <div>
+        <div class="kicker">Westfield · Carmel · Zionsville</div>
+        <h1>Quality over <em>quantity.</em></h1>
+        <p class="lead">Rio's Landscaping provides landscape and lawn care for homeowners and HOAs in Westfield and the surrounding communities, through every season.</p>
+      </div>
+      <div class="side">
+        <a class="btn" href="tel:+13178672500">Get an Estimate</a>
+        <a class="tel" href="tel:+13178672500">(317) 867-2500</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <div class="center">
+      <div class="eyebrow">What we do</div>
+      <h2>Landscaping services</h2>
+      <p class="sub">Lawn maintenance, landscape work, irrigation, and winter services for residential and commercial properties.</p>
+    </div>
+    <div class="svc">
+      <div><div class="ico">🌿</div><h3>Lawn Maintenance</h3><p>Weekly mowing, trimming, and lawn care packages tailored to your property.</p></div>
+      <div><div class="ico">🌳</div><h3>Landscape Construction</h3><p>Landscape installation and renovation, including trees, bushes, and boulders.</p></div>
+      <div><div class="ico">🪵</div><h3>Mulch &amp; Shrub Trimming</h3><p>Fresh mulch and careful shrub trimming to keep beds neat and healthy.</p></div>
+      <div><div class="ico">💧</div><h3>Irrigation</h3><p>Irrigation system installation, repair, and annual maintenance.</p></div>
+      <div><div class="ico">🍂</div><h3>Lawn Treatments</h3><p>Fertilizing and treatments that keep your lawn looking its best.</p></div>
+      <div><div class="ico">❄️</div><h3>Snow Removal &amp; Ice Management</h3><p>Driveway plowing and ice management through the winter months.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="stack">
+      <img class="a" src="img/mow.jpg" alt="Landscaping crew mowing and trimming a large lawn with mature trees" decoding="async">
+      <img class="b" src="img/snow.jpg" alt="Pickup truck with a snow plow clearing a snowy suburban driveway" decoding="async">
+    </div>
+    <div>
+      <div class="eyebrow">About us</div>
+      <h2>Dependable care, season after season</h2>
+      <p class="quote">“We believe it's all about quality over quantity.”</p>
+      <p>Rio's Landscaping is a Westfield-based landscaping company serving residential and commercial clients in Westfield, Carmel, Zionsville, and surrounding areas. We offer lawn maintenance packages that fit your individual needs, along with landscape construction, irrigation, and snow removal.</p>
+      <p>Our goal is to be the team you can count on for season-long care of your outdoor space.</p>
+      <a class="btn" href="tel:+13178672500">Get an Estimate</a>
+    </div>
+  </div>
+</section>
+
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <div class="eyebrow">Google reviews</div>
+    <h2>What our clients say</h2>
+    <p class="sub">Rated 4.1 stars from 15 reviews on Google.</p>
+    <div class="rev-grid">
+      <div class="rev"><div class="stars">★★★★★</div><p>“I’ve had nothing but positive experiences with Rios Landscaping. They’re hardworking, honest, and genuinely care about doing the job right.”</p><div class="who">Kivinity King</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Very happy with the work Rios Landscaping did for us. They cleaned up the yard, trimmed everything perfectly, and left the property looking great. Communication was easy and the price was fair.”</p><div class="who">Rob Miranda</div></div>
+      <div class="rev"><div class="stars">★★★★★</div><p>“Rios Landscaping provides outstanding service. We have been clients for more than 10 years and have remained highly satisfied. Our yard always looks great!”</p><div class="who">Jennifer Meece</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="txt">
+      <div class="eyebrow">Contact</div>
+      <h2>Let's talk about your property</h2>
+      <p class="sub">Call Rio's Landscaping to schedule an estimate.</p>
+      <a class="big" href="tel:+13178672500">(317) 867-2500</a><br>
+      <a class="btn" href="tel:+13178672500">Get an Estimate</a>
+      <div class="details">Email: <a href="mailto:rioslandscaping74@gmail.com">rioslandscaping74@gmail.com</a><br>Mon–Fri 8:00 AM – 5:00 PM · Westfield, IN 46074</div>
+    </div>
+    <img src="img/hero.jpg" alt="Landscaped backyard patio at dusk" decoding="async">
+  </div>
+</section>
+
+<footer>
+  <div class="wrap"><span>© Rio's Landscaping · Westfield, IN 46074</span><span>Demo site for preview purposes only.</span></div>
+</footer>
+</body>
+</html>

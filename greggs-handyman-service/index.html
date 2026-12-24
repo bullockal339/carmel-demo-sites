@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Gregg's Handyman Service | Handyman in Noblesville &amp; Hamilton County, IN</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1d2b3a;--navy2:#28394c;--amber:#e8a317;--amber-d:#c4860a;--paper:#f4f2ee;--ink:#1d2b3a;--muted:#5d6874;--line:#e1ddd5}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"Source Sans 3",-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:#fff;line-height:1.65}
+a{color:inherit}
+img{max-width:100%}
+h1,h2,h3,.brand{font-family:"Oswald","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.02em;font-weight:600}
+.demo{background:#fff4d6;color:#6b5300;font-size:13px;text-align:center;padding:6px 12px}
+.layout{display:grid;grid-template-columns:270px 1fr;min-height:100vh}
+aside{background:var(--navy);color:#fff;padding:34px 28px;position:sticky;top:0;height:100vh;display:flex;flex-direction:column;gap:26px}
+.brand{font-size:30px;line-height:1.05;text-decoration:none;color:#fff}
+.brand span{display:block;color:var(--amber)}
+.vet{display:inline-block;border:1px solid rgba(255,255,255,.35);padding:4px 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700}
+aside nav{display:flex;flex-direction:column;gap:4px;border-top:1px solid rgba(255,255,255,.15);padding-top:18px}
+aside nav a{text-decoration:none;color:#d6dde5;font-weight:600;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+aside nav a:hover{color:var(--amber)}
+.side-cta{margin-top:auto}
+.btn{display:inline-block;background:var(--amber);color:#1d2b3a!important;text-decoration:none;font-weight:700;padding:13px 22px;text-transform:uppercase;letter-spacing:.06em;font-size:15px;border:0}
+.btn:hover{background:var(--amber-d)}
+.side-cta .btn{display:block;text-align:center}
+.side-cta .ph{display:block;margin-top:12px;text-align:center;font-weight:700;text-decoration:none;font-size:19px;color:#fff}
+.side-cta .em{display:block;margin-top:6px;text-align:center;font-size:13px;color:#b9c3ce;word-break:break-all}
+main{min-width:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;background:var(--paper)}
+.hero .txt{padding:80px 56px;align-self:center}
+.hero img{width:100%;height:100%;min-height:480px;object-fit:cover;display:block}
+.eyebrow{color:var(--amber-d);font-weight:700;letter-spacing:.16em;text-transform:uppercase;font-size:13px}
+h1{font-size:56px;line-height:1.02;margin:12px 0 18px}
+.lead{font-size:19px;color:var(--muted);margin:0 0 28px;max-width:520px}
+.row{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.row .tel{font-weight:700;font-size:19px;text-decoration:none}
+section{padding:70px 56px}
+section.alt{background:var(--paper)}
+h2{font-size:38px;margin:0 0 10px;line-height:1.1}
+.sub{color:var(--muted);margin:0 0 32px;max-width:640px;font-size:17px}
+.svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:3px solid var(--navy)}
+.svc{padding:22px 22px 22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:44px 1fr;gap:14px}
+.svc:nth-child(odd){padding-right:30px}
+.svc .ico{width:44px;height:44px;background:var(--navy);color:var(--amber);display:flex;align-items:center;justify-content:center;font-size:22px}
+.svc h3{margin:0 0 4px;font-size:20px}
+.svc p{margin:0;color:var(--muted)}
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px}
+.photos img{width:100%;height:280px;object-fit:cover;display:block}
+.about{display:grid;grid-template-columns:1.2fr .8fr;gap:40px}
+.facts{background:var(--navy);color:#fff;padding:28px}
+.facts div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.14);font-size:15px}
+.facts div span:first-child{color:#b9c3ce}
+.reviews-wrap{display:grid;grid-template-columns:240px 1fr;gap:36px}
+.score{background:var(--amber);padding:26px;align-self:start}
+.score b{display:block;font-family:"Oswald",sans-serif;font-size:64px;line-height:1}
+.rev{padding:20px 0;border-bottom:1px solid var(--line)}
+.rev:first-child{padding-top:0}
+.rev .stars{color:var(--amber-d);letter-spacing:2px}
+.rev p{margin:6px 0;font-size:17px}
+.rev .who{font-weight:700;font-size:14px;color:var(--muted)}
+.contact{background:var(--navy);color:#fff;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.contact h2{margin:0}
+.contact p{margin:6px 0 0;color:#c5ced8}
+.contact .big{font-family:"Oswald",sans-serif;font-size:40px;text-decoration:none;color:var(--amber)}
+footer{padding:22px 56px;font-size:14px;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.mtop{display:none}
+@media(max-width:980px){
+ .layout{grid-template-columns:1fr}
+ aside{position:static;height:auto;flex-direction:row;align-items:center;flex-wrap:wrap;padding:18px 22px;gap:14px}
+ aside nav{flex-direction:row;flex-wrap:wrap;gap:14px;border:0;padding:0;margin-left:auto}
+ aside nav a{border:0;padding:0}
+ .side-cta{display:none}
+ .mtop{display:inline-block}
+ .hero{grid-template-columns:1fr}
+ .hero .txt{padding:44px 24px}
+ .hero img{min-height:0;height:300px}
+ section{padding:50px 24px}
+ footer{padding:20px 24px}
+ h1{font-size:42px}
+}
+@media(max-width:640px){
+ .svc-grid,.photos,.about,.reviews-wrap{grid-template-columns:1fr}
+ aside nav{width:100%;margin-left:0}
+ h1{font-size:36px} h2{font-size:30px}
+ .photos img{height:220px}
+}
+</style>
+</head>
+<body id="top">
+<div class="demo">Demo website concept prepared for Gregg's Handyman Service. This is not the company's official website.</div>
+<div class="layout">
+<aside>
+  <a class="brand" href="#top">Gregg's <span>Handyman Service</span></a>
+  <div><span class="vet">Veteran owned &amp; operated</span></div>
+  <nav>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+    <a class="btn mtop" href="tel:+13176060459">Get an Estimate</a>
+  </nav>
+  <div class="side-cta">
+    <a class="btn" href="tel:+13176060459">Get an Estimate</a>
+    <a class="ph" href="tel:+13176060459">(317) 606-0459</a>
+    <a class="em" href="mailto:greggshandymanservice@gmail.com">greggshandymanservice@gmail.com</a>
+  </div>
+</aside>
+<main>
+  <div class="hero">
+    <div class="txt">
+      <div class="eyebrow">Noblesville · Hamilton County &amp; surrounding area</div>
+      <h1>Your local handyman for repairs, installs, and odd jobs.</h1>
+      <p class="lead">Gregg's Handyman Service is a veteran-owned handyman business based in Noblesville, handling all kinds of home repairs and small projects with quality service and fair pricing.</p>
+      <div class="row">
+        <a class="btn" href="tel:+13176060459">Get an Estimate</a>
+        <a class="tel" href="tel:+13176060459">(317) 606-0459</a>
+      </div>
+    </div>
+    <img src="img/hero.jpg" alt="Handyman using a cordless drill to install a cabinet door in a bright kitchen" fetchpriority="high" decoding="async">
+  </div>
+
+  <section id="services">
+    <h2>Services</h2>
+    <p class="sub">From a quick fix to a weekend project, here's some of the work we take on. If you don't see your job listed, just ask.</p>
+    <div class="svc-grid">
+      <div class="svc"><div class="ico">🔧</div><div><h3>General Home Repairs</h3><p>Small repairs and odd jobs around the house, from caulking to fixing broken drawers.</p></div></div>
+      <div class="svc"><div class="ico">🌀</div><div><h3>Dryer Vent Cleaning</h3><p>Dryer vent cleaning to keep your dryer running efficiently and safely.</p></div></div>
+      <div class="svc"><div class="ico">🚰</div><div><h3>Plumbing Repairs &amp; Installs</h3><p>Toilet installation and repair, water heater checks, and water softener installation.</p></div></div>
+      <div class="svc"><div class="ico">💡</div><div><h3>Light Fixtures &amp; Ceiling Fans</h3><p>Replacing and installing light fixtures and ceiling fans.</p></div></div>
+      <div class="svc"><div class="ico">🚪</div><div><h3>Doors, Floors &amp; Railings</h3><p>Hanging doors, installing wood floors, and putting up outdoor railings.</p></div></div>
+      <div class="svc"><div class="ico">🔌</div><div><h3>Small Appliance Repair</h3><p>Repair or replacement of small household appliances.</p></div></div>
+      <div class="svc"><div class="ico">🔋</div><div><h3>Smoke Detector Checks</h3><p>Smoke detector battery replacement and safety checks.</p></div></div>
+      <div class="svc"><div class="ico">🏠</div><div><h3>Ceiling &amp; Drywall Repair</h3><p>Repairs to damaged ceilings and drywall to get your rooms looking right again.</p></div></div>
+    </div>
+    <div class="photos">
+      <img src="img/dryer.jpg" alt="Handyman cleaning lint from a dryer vent in a laundry room" decoding="async">
+      <img src="img/repair.jpg" alt="Newly installed white toilet in a clean bathroom with a wrench on the floor" decoding="async">
+    </div>
+  </section>
+
+  <section class="alt" id="about">
+    <div class="about">
+      <div>
+        <h2>About Gregg's Handyman Service</h2>
+        <p>Gregg's Handyman Service is a veteran-owned and operated handyman business run by Scott Gregg out of Noblesville, serving Hamilton County and the surrounding area.</p>
+        <p>Scott does all kinds of handyman work, from everyday repairs and installations to dryer vent cleaning and plumbing fixes. The goal is simple: do it right the first time, with quality service and fair pricing.</p>
+        <a class="btn" href="tel:+13176060459">Get an Estimate</a>
+      </div>
+      <div class="facts">
+        <div><span>Owner</span><span>Scott Gregg</span></div>
+        <div><span>Phone</span><span>(317) 606-0459</span></div>
+        <div><span>Email</span><span>greggshandymanservice@&shy;gmail.com</span></div>
+        <div><span>Location</span><span>Noblesville, IN 46060</span></div>
+        <div><span>Service area</span><span>Hamilton County &amp; surrounding area</span></div>
+        <div><span>Google rating</span><span>4.3 ★ (11 reviews)</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <h2>Customer Reviews</h2>
+    <p class="sub">Here's what customers have said on Google.</p>
+    <div class="reviews-wrap">
+      <div class="score"><b>4.3</b>★★★★☆<div>11 Google reviews</div></div>
+      <div>
+        <div class="rev"><div class="stars">★★★★★</div><p>“Scott Gregg always goes above and beyond to help us. We've used his services many times and we are always satisfied with the quality of service he provides. He is professional and trustworthy. His prices are always very reasonable and he's a veteran!!!”</p><div class="who">Jamie C · Google review</div></div>
+        <div class="rev"><div class="stars">★★★★★</div><p>“Scott has done several jobs for us including a hefty electrical job in our garage. He is very reasonably priced, knowledgeable, timely, and willing to help in any way that he can. Highly recommend!”</p><div class="who">Jessy Jones · Google review</div></div>
+        <div class="rev"><div class="stars">★★★★★</div><p>“Cleaned out dryer vents in attic! Went above and beyond for an out of ordinary task. Did not give up and exceeded expectations. We will definitely make him our only handyman for future services.”</p><div class="who">Veronica Wagner · Google review</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div>
+      <h2>Have a job that needs doing?</h2>
+      <p>Call or email to talk it over and get an estimate.</p>
+    </div>
+    <a class="big" href="tel:+13176060459">(317) 606-0459</a>
+    <a class="btn" href="tel:+13176060459">Get an Estimate</a>
+  </section>
+  <footer><span>© Gregg's Handyman Service · Noblesville, IN 46060</span><span>Demo site for preview purposes only.</span></footer>
+</main>
+</div>
+</body>
+</html>
